@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Awareness Quiz | DisasterReady</title>
+ <link rel="stylesheet" href="style.css">
+ <script src="script.js" defer></script>
+</head>
+<body>
+ <header>
+  <a class="logo" href="index.html">DisasterReady</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="types.html">Disaster Types</a>
+    <a href="safety.html">Safety Guidelines</a>
+    <a href="kit.html">Emergency Kit</a>
+    <a href="contacts.html">Emergency Contacts</a>
+    <a href="quiz.html" class="active">Awareness Quiz</a>
+  </nav>
+ </header>
+ <main>
+  <div class="hero">
+    <small>NATURAL DISASTER AWARENESS</small>
+    <h1>Test your knowledge</h1>
+    <p>Choose the safest answer to each question.</p>
+
+   </div>
+<section>
+ <h2>Five quick questions</h2>
+ <form id="quiz">
+<fieldset><legend>1. During an earthquake, what should you do?</legend>
+<label><input required type="radio" name="q0" value="0"> Drop, cover and hold on</label>
+<label><input required type="radio" name="q0" value="1"> Run toward windows</label>
+</fieldset>
+<fieldset><legend>2. What should you do near floodwater?</legend>
+<label><input required type="radio" name="q1" value="0"> Drive through it</label>
+<label><input required type="radio" name="q1" value="1"> Avoid it and move to higher ground</label>
+</fieldset>
+<fieldset><legend>3. What belongs in an emergency kit?</legend>
+<label><input required type="radio" name="q2" value="0"> Water and first aid supplies</label>
+<label><input required type="radio" name="q2" value="1"> Only toys</label>
+</fieldset>
+<fieldset><legend>4. When authorities order evacuation, what should you do?</legend>
+<label><input required type="radio" name="q3" value="0"> Ignore the warning</label>
+<label><input required type="radio" name="q3" value="1"> Follow the evacuation instructions</label>
+</fieldset>
+<fieldset><legend>5. What is India’s emergency number?</legend>
+<label><input required type="radio" name="q4" value="0"> 112</label>
+<label><input required type="radio" name="q4" value="1"> 555</label>
+</fieldset>
+<button type="submit">Check score</button>
+<button type="reset">Try again</button>
+
+<p id="result" aria-live="polite"></p>
+</form>
+</section>
+   <aside><h2>Awareness today. Safety tomorrow.</h2>
+   <p>Stay informed and follow official emergency instructions.</p></aside>
+ </main>
+ <footer>Krishna Solanki | BTTC26O1074<br>DisasterReady · Educational project</footer>
+</body>
+</html>
